@@ -10,4 +10,7 @@ $ cf login -a https://api.local.pcfdev.io --skip-ssl-validation
 Email: user
 Password: pass
 ```
-
+3. Create Configuration server in PCF Dev
+```
+cf create-service -c '{"git": { "uri": "https://github.com/rachitsaxena/book-store-cloud-configs"}}' p-config-server standard config-server
+```
